@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+# I'm person who passonate to learn new things.
 <!--
 **Chipboong/Chipboong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
